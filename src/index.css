@@ -20,7 +20,6 @@ body {
   height: 100vh;
   background: #111100;
   color: #1b0101;
-  background: black;
 }
 .Header {
   display: grid;
