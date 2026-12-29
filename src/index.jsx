@@ -13,7 +13,7 @@ const Home = () => {
       <header className="Header">
         <div className="logo">
           <img
-            src="../public/genzera-head.png"
+            src="../public/genzera-hd.png"
             alt="Logo"
             width="120px"
             height="21px"
