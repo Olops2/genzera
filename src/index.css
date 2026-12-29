@@ -20,13 +20,7 @@ body {
   height: 100vh;
   background: #111100;
   color: #1b0101;
-  background: #332723;
-  background: linear-gradient(
-    145deg,
-    rgba(51, 39, 35, 1) 0%,
-    rgba(97, 67, 42, 1) 50%,
-    rgba(61, 15, 9, 1) 100%
-  );
+  background: black;
 }
 .Header {
   display: grid;
